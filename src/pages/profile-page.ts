@@ -9,7 +9,7 @@ export class ProfilePage extends LitElement{
       <div class="container">
           <div>profile</div>
           <profile-detail>
-          </profile-detail
+          </profile-detail>
       </div>
     `;
   }
