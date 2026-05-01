@@ -3,6 +3,8 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "main": "app-main.ts",
+  "module": "app-main.ts",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
